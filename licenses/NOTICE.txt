@@ -1,0 +1,10 @@
+Three.js — MIT
+https://threejs.org/
+
+MediaPipe Tasks Vision — Apache-2.0
+Copyright 2022 The MediaPipe Authors.
+https://github.com/google-ai-edge/mediapipe
+
+MediaPipe Hand Landmarker (Full), float16 v1 — Apache-2.0
+https://huggingface.co/litert-community/MediaPipe-HandLandmarker-Full
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
