@@ -13,14 +13,16 @@
     }
   </script>
   <link rel="icon" type="image/svg+xml" href="./star.svg">
-  <script type="module" crossorigin src="./assets/index-Duldf3GZ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BEshJRUS.css">
+  <script type="module" crossorigin src="./assets/index-C5mX8TG-.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DsmTln3K.css">
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="icon-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></symbol>
     <symbol id="icon-off" viewBox="0 0 24 24"><path d="m3 3 18 18M10 6h4a2 2 0 0 1 2 2v2l5-3v10l-2-1m-3 1a2 2 0 0 1-2 1H5a2 2 0 0 1-2-2V8c0-.6.2-1.1.6-1.5"/></symbol>
     <symbol id="icon-image" viewBox="0 0 24 24"><path d="M12 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M15 5h7m-3.5-3.5v7M3 17l5-5 4 4 3-3 6 5"/><circle cx="8" cy="8.5" r="1"/></symbol>
+    <symbol id="icon-album" viewBox="0 0 24 24"><rect x="3" y="6" width="16" height="15" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12M3 17l5-5 3 3 2-2 6 6"/><circle cx="14.5" cy="10.5" r="1"/></symbol>
+    <symbol id="icon-trash" viewBox="0 0 24 24"><path d="M4 6h16M9 6V3h6v3M7 6l1 15h8l1-15M10 10v7m4-7v7"/></symbol>
     <symbol id="icon-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v12M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="18" cy="15" rx="3" ry="2"/></symbol>
     <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
   </svg>
@@ -32,6 +34,7 @@
       <button id="camera-button" type="button" aria-label="开启摄像头" aria-pressed="false"><svg aria-hidden="true"><use href="#icon-video"/></svg></button>
       <button id="upload-button" type="button" aria-label="添加照片"><svg aria-hidden="true"><use href="#icon-image"/></svg></button>
       <button id="music-button" type="button" aria-label="选择背景音乐" aria-pressed="false"><svg aria-hidden="true"><use href="#icon-music"/></svg></button>
+      <button id="gallery-button" type="button" aria-label="打开共享相册"><svg aria-hidden="true"><use href="#icon-album"/></svg></button>
     </div>
     <output id="album-feedback" class="album-feedback" role="status" hidden></output>
     <input id="photo-input" type="file" accept="image/*" multiple hidden>
@@ -40,6 +43,16 @@
     <p id="scene-error" class="sr-only" role="status" hidden>当前浏览器无法加载 3D 场景。</p>
     <p id="notice" class="sr-only" role="status"></p>
   </main>
+
+  <dialog id="gallery" class="gallery" aria-labelledby="gallery-title">
+    <header>
+      <h2 id="gallery-title">共享相册</h2>
+      <button id="close-gallery" type="button" aria-label="关闭共享相册"><svg aria-hidden="true"><use href="#icon-close"/></svg></button>
+    </header>
+    <p id="gallery-note" role="status" hidden></p>
+    <ul id="gallery-grid" class="gallery-grid"></ul>
+    <p id="gallery-empty" class="gallery-empty" role="status">正在读取照片…</p>
+  </dialog>
 
   <dialog id="photo-dialog" class="photo-dialog" aria-label="照片">
     <figure id="photo-card" class="photo-card">
