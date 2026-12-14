@@ -13,8 +13,8 @@
     }
   </script>
   <link rel="icon" type="image/svg+xml" href="./star.svg">
-  <script type="module" crossorigin src="./assets/index-VOQ6mGRc.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DsmTln3K.css">
+  <script type="module" crossorigin src="./assets/index-DTw3ZGdr.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dz7gR3Uo.css">
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -43,6 +43,17 @@
     <p id="scene-error" class="sr-only" role="status" hidden>当前浏览器无法加载 3D 场景。</p>
     <p id="notice" class="sr-only" role="status"></p>
   </main>
+
+  <dialog id="publish" class="gallery publish" aria-labelledby="publish-title" aria-describedby="publish-info">
+    <form method="dialog">
+      <h2 id="publish-title">公开上传照片？</h2>
+      <p id="publish-info">照片会显示在共享相册，并写入 GitHub 公开仓库的 photos 目录。任何人都能查看和下载。即使删除，提交历史里仍可能保留照片。</p>
+      <footer>
+        <button value="cancel" autofocus>取消</button>
+        <button value="publish" id="confirm-publish">公开上传</button>
+      </footer>
+    </form>
+  </dialog>
 
   <dialog id="gallery" class="gallery" aria-labelledby="gallery-title">
     <header>
